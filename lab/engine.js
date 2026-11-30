@@ -62,7 +62,7 @@ globalThis.__lab = {
   resetCache() { botDecisionCache = null; },
   loadData, initDraft, botDecision, confirmPick, pickBlockedFor, currentPlayer,
   synergyBetween, shownBase, categoryOf, teamAssignment, upgradeUnits,
-  unitsHavePairData, upgradePairValue, toAbilityItem, buildScore, slotsLeftFor,
+  unitsHavePairData, upgradePairValue, toAbilityItem, buildScore, slotsLeftFor, personalParts,
   PICK_ORDER, ROLES,
 };
 `;
