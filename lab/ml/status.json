@@ -1,6 +1,6 @@
 {
  "in_charge": false,
- "forward_games": 77556,
- "learner_acc": 0.657,
- "judge_acc": 0.6538
+ "forward_games": 84823,
+ "learner_acc": 0.6561,
+ "judge_acc": 0.6529
 }
