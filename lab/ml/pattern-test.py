@@ -9,6 +9,12 @@ for f in sorted(glob.glob('data/ad-games*.jsonl')):
         if l.strip(): g=json.loads(l); games[g['match_id']]=g
 F=json.load(open('runs/ad-games-features.json')); F=[f for f in F if f['match_id'] in games]
 F.sort(key=lambda f:games[f['match_id']]['start_time'])
+# Group by patch (games from different patches aren't comparable): PATCHES=1 keeps only
+# the current patch; the default keeps the current and previous one and drops older games.
+import os as _os
+_ps = sorted({f.get('patch') for f in F if f.get('patch') is not None})[-int(_os.environ.get('PATCHES', '2')):]
+F = [f for f in F if f.get('patch') in _ps]
+print('patches', _ps, 'games', len(F))
 T=json.load(open('data/ability_tags.json')); L=T['legend']; t=T['tags']; t.update(json.load(open('data/ability_tags_edits.json')))
 tags=sorted(L); ix={k:i for i,k in enumerate(tags)}; K=len(tags)
 n=len(F); y=np.array([int(f['radiant_win']) for f in F])

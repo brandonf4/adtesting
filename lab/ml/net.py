@@ -23,6 +23,7 @@ MODEL = os.path.join(HERE, 'model.pt')
 MAXI = 6  # model + up to 5 abilities per seat
 CFG = dict(d=32, drop=0.3, skill=True)
 FIT = dict(wd=1e-2, skill_wd=3e-3)
+PREV_PATCH_WEIGHT = 0.3  # a game from the previous patch counts this much
 VERDICT_WEIGHT = 20.0  # one of Brandon's verdicts counts as much as 20 real games
 
 
@@ -35,6 +36,11 @@ def load():
     F = json.load(open(os.path.join(LAB, 'runs/ad-games-features.json')))
     F = [f for f in F if f['match_id'] in games]
     F.sort(key=lambda f: games[f['match_id']]['start_time'])
+    # Patches change the game a lot (Brandon, 2026-12-02): learn from the current
+    # patch, keep the one before it at reduced weight (see PREV_PATCH_WEIGHT), drop older.
+    patches = sorted({f.get('patch') for f in F if f.get('patch') is not None})
+    keep = set(patches[-2:])
+    F = [f for f in F if f.get('patch') in keep]
     return games, F
 
 
@@ -273,6 +279,9 @@ def run_train(args):
         v = Vocab.build(games, F); cfg = CFG; net = make(v, **cfg); lr, epochs = 2e-3, args.epochs
     allF = F + V; data = v.encode(games, allF); n = len(F)
     w = torch.ones(len(allF)); w[n:] = VERDICT_WEIGHT
+    cur = max(f['patch'] for f in F)
+    for i, f in enumerate(F):
+        if f['patch'] != cur: w[i] = PREV_PATCH_WEIGHT
     m = int(n * .92); idx = torch.arange(n)  # newest 8% held back to decide when to stop
     tr = torch.cat([idx[:m], torch.arange(n, len(allF))])
     torch.manual_seed(0)
