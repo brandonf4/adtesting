@@ -156,6 +156,9 @@
    "pos1": 1.2,
    "support": 0.3,
    "mid": 0
+  },
+  "night_stalker_crippling_fear": {
+   "support": 1.0
   }
  }
 }

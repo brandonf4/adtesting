@@ -3984,12 +3984,12 @@
    "pos1": -0.255,
    "mid": -0.141,
    "offlane": 2.539,
-   "support": 0.087,
+   "support": 1.0,
    "raw": {
     "pos1": -0.062,
     "mid": -0.23,
     "offlane": 57.2,
-    "support": 0.022
+    "support": 0.169
    }
   },
   "night_stalker_darkness": {
