@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-15",
+ "updated": "2026-12-10",
  "description": "Synergy edits baked into the site; they replace windrun pair values for every browser. Keys are ability/model names sorted alphabetically, joined by |. 'estimated' pairs are blanket model rules treated like estimated anti-synergy: no known-combo bonus, the seat's role weight applies, and they don't feed model roles.",
  "overrides": {
   "antimage_blink|queenofpain_blink": -9,
@@ -17,8 +17,7 @@
   "medusa_split_shot|rubick_arcane_supremacy": -7,
   "monkey_king_wukongs_command|nevermore": 8,
   "invoker_tornado_ad|tinker_rearm": 10,
-  "ember_spirit_sleight_of_fist|lion_finger_of_death": 3,
-  "grimstroke_soul_chain|largo": 10
+  "ember_spirit_sleight_of_fist|lion_finger_of_death": 3
  },
  "readable": [
   {
@@ -1234,11 +1233,6 @@
    "pair": "Sleight of Fist (Ember Spirit) + Finger of Death (Lion)",
    "value": 3,
    "windrun": null
-  },
-  {
-   "pair": "Largo (model) + Soulbind (Grimstroke)",
-   "value": 10,
-   "windrun": 6.77
   }
  ],
  "estimated": {

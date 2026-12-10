@@ -1,804 +1,808 @@
 {
- "note": "Scepter/shard upgrades per AD pick (game files + Brandon corrections). excess = winrate with upgrade - without, minus the average for picks with no such upgrade (scepter 9.7, shard 6.55). needs = other picks required in the same build.",
+ "note": "Scepter/shard upgrades per AD pick (game files + Brandon corrections). excess = winrate with upgrade - without, minus the average for picks with no such upgrade (7.42: scepter 8.83, shard 5.84). needs = other picks required in the same build. Refreshed by scripts/build-aghs.py.",
  "scepter": {
-  "abaddon_borrowed_time": {
-   "excess": 0.05
+  "abaddon_death_coil": {
+   "excess": 4.0
   },
   "abyssal_underlord_dark_portal": {
-   "excess": 4.16,
+   "excess": 2.92,
    "needs": [
     "abyssal_underlord_pit_of_malice"
    ]
   },
   "alchemist": {
-   "excess": 3.14
+   "excess": 1.51
   },
   "ancient_apparition": {
-   "excess": -0.32
+   "excess": 1.72
   },
   "ancient_apparition_chilling_touch": {
-   "excess": 11.78
+   "excess": 8.22
   },
   "antimage_blink": {
-   "excess": -0.66
+   "excess": 1.47
   },
   "antimage_mana_break": {
-   "excess": 3.9
+   "excess": 3.17
   },
   "arc_warden_flux": {
-   "excess": 8.53
+   "excess": 5.37
   },
   "axe_counter_helix": {
-   "excess": 5.35
+   "excess": 4.5
   },
   "bane_fiends_grip": {
-   "excess": 7.04
+   "excess": 6.41
   },
   "batrider_flaming_lasso": {
-   "excess": 3.56
+   "excess": 0.21
   },
   "beastmaster_primal_roar": {
-   "excess": -0.1
+   "excess": 0.38
   },
   "bloodseeker_rupture": {
-   "excess": 0.67
+   "excess": 2.05
   },
   "bounty_hunter_shuriken_toss": {
-   "excess": 1.34,
+   "excess": -2.37,
    "needs": [
     "bounty_hunter_track"
    ]
   },
   "brewmaster_primal_split": {
-   "excess": 0.98,
+   "excess": 2.9,
    "needs": [
     "brewmaster_drunken_brawler"
    ]
   },
   "bristleback_bristleback": {
-   "excess": 0.05
+   "excess": -0.98
   },
   "broodmother_spawn_spiderlings": {
-   "excess": 1.34
+   "excess": -4.22
   },
   "centaur_stampede": {
-   "excess": 1.8
+   "excess": 0.03
   },
   "chaos_knight_phantasm": {
-   "excess": 7.89
+   "excess": 7.16
   },
   "chen_hand_of_god": {
-   "excess": 1.48
+   "excess": 1.79
   },
   "crystal_maiden_freezing_field": {
-   "excess": 10.7
+   "excess": 8.17
   },
   "dark_seer_wall_of_replica": {
-   "excess": 10.45
+   "excess": 5.32
   },
   "dark_willow_shadow_realm": {
-   "excess": 16.97
+   "excess": 6.93
   },
   "dawnbreaker": {
-   "excess": 0.18
+   "excess": 1.93
   },
   "dawnbreaker_solar_guardian": {
-   "excess": 3.29
+   "excess": 2.53
   },
   "dazzle_shadow_wave": {
-   "excess": 6.66
+   "excess": 5.0
   },
-  "death_prophet_exorcism": {
-   "excess": 2.07
+  "death_prophet_spirit_siphon": {
+   "excess": 6.01
   },
   "disruptor_static_storm": {
-   "excess": 0.01
+   "excess": 1.83
   },
   "doom_bringer_doom": {
-   "excess": 1.9
+   "excess": 2.74
   },
   "dragon_knight_elder_dragon_form": {
-   "excess": 13.89
+   "excess": 11.71
   },
   "drow_ranger_frost_arrows": {
-   "excess": 5.8
+   "excess": 7.56
   },
   "earth_spirit_magnetize": {
-   "excess": -0.23
+   "excess": 0.9
   },
   "earthshaker_enchant_totem": {
-   "excess": 6.17
+   "excess": 5.02
   },
   "elder_titan_ancestral_spirit": {
-   "excess": 6.13
+   "excess": 3.7
   },
   "ember_spirit_fire_remnant": {
-   "excess": 5.74
+   "excess": 4.67
   },
   "enchantress_enchant": {
-   "excess": 7.32
+   "excess": 3.7
   },
   "enigma_black_hole": {
-   "excess": 6.61
+   "excess": 7.73
   },
   "faceless_void_time_walk": {
-   "excess": -1.29
+   "excess": 0.2
   },
   "furion_wrath_of_nature": {
-   "excess": 0.67
+   "excess": -0.17
   },
   "grimstroke_soul_chain": {
-   "excess": 5.49
+   "excess": 4.21
   },
   "gyrocopter_flak_cannon": {
-   "excess": 11.02
-  },
-  "hoodwink_sharpshooter": {
-   "excess": -0.44
-  },
-  "huskar_life_break": {
-   "excess": 8.03
-  },
-  "jakiro_macropyre": {
-   "excess": 3.57
-  },
-  "juggernaut_omni_slash": {
-   "excess": 11.08
-  },
-  "keeper_of_the_light_spirit_form": {
-   "excess": 4.63
-  },
-  "kunkka_ghostship": {
    "excess": 3.77
   },
+  "hoodwink_sharpshooter": {
+   "excess": 0.38
+  },
+  "huskar_life_break": {
+   "excess": 6.07
+  },
+  "jakiro_macropyre": {
+   "excess": 3.74
+  },
+  "juggernaut_blade_fury": {
+   "excess": 3.06
+  },
+  "juggernaut_omni_slash": {
+   "excess": -3.41
+  },
+  "keeper_of_the_light_spirit_form": {
+   "excess": 4.18
+  },
+  "kunkka_ghostship": {
+   "excess": 5.42
+  },
   "largo_amphibian_rhapsody": {
-   "excess": 2.7
+   "excess": 1.79
   },
   "legion_commander_press_the_attack": {
-   "excess": 7.77
+   "excess": 6.47
   },
   "leshrac_pulse_nova": {
-   "excess": 0.35
+   "excess": 2.25
   },
   "lich_sinister_gaze": {
-   "excess": 6.19
+   "excess": 3.85
   },
   "life_stealer_infest": {
-   "excess": 6.6
+   "excess": 2.22
   },
   "lina_laguna_blade": {
-   "excess": 1.43
+   "excess": -0.58
   },
   "lion_finger_of_death": {
-   "excess": 7.94
+   "excess": 3.73
   },
   "lone_druid_entangle": {
-   "excess": 6.72
+   "excess": 6.85
   },
   "luna_eclipse": {
-   "excess": 6.1,
+   "excess": 2.93,
    "needs": [
     "luna_lucent_beam"
    ]
   },
   "lycan_shapeshift": {
-   "excess": 1.1
+   "excess": -0.14
   },
   "magnataur_reverse_polarity": {
-   "excess": 1.07
+   "excess": 1.14
   },
   "marci_unleash": {
-   "excess": 5.51
+   "excess": 5.29
   },
   "mars_arena_of_blood": {
-   "excess": 2.76
+   "excess": 4.33
   },
   "medusa_split_shot": {
-   "excess": 11.89
+   "excess": 8.99
   },
   "meepo_poof": {
-   "excess": 3.03
+   "excess": -2.49
   },
   "mirana_arrow": {
-   "excess": -0.27
+   "excess": -0.79
   },
   "monkey_king_wukongs_command": {
-   "excess": 14.88
+   "excess": 11.95
   },
   "muerta_dead_shot": {
-   "excess": 5.79
+   "excess": 3.46
   },
   "naga_siren_ensnare": {
-   "excess": 3.66
+   "excess": 3.77
   },
   "necrolyte_heartstopper_aura": {
-   "excess": 10.38
+   "excess": 8.01
   },
   "nevermore_requiem": {
-   "excess": 2.0
+   "excess": 3.31
   },
   "night_stalker": {
-   "excess": 2.67
+   "excess": 6.34
   },
   "nyx_assassin_vendetta": {
-   "excess": -3.75
+   "excess": -5.62
   },
   "obsidian_destroyer_objurgation": {
-   "excess": 11.09
+   "excess": 8.91
   },
   "ogre_magi_fireblast": {
-   "excess": 0.75
+   "excess": 0.46
   },
   "omniknight_guardian_angel": {
-   "excess": 4.81
+   "excess": 3.43
   },
   "oracle_false_promise": {
-   "excess": 0.32
+   "excess": 1.13
   },
   "pangolier_shield_crash": {
-   "excess": 1.94
+   "excess": -0.88
   },
   "phantom_assassin_coup_de_grace": {
-   "excess": 2.57
+   "excess": 0.81
   },
   "phantom_lancer_phantom_edge": {
-   "excess": 5.65
+   "excess": 4.27
   },
   "phoenix_supernova": {
-   "excess": 2.61
+   "excess": 1.3
   },
   "primal_beast_uproar": {
-   "excess": 13.21
+   "excess": 10.11
   },
   "puck_dream_coil": {
-   "excess": 9.46
+   "excess": 6.11
   },
   "pudge_rot": {
-   "excess": 16.39
-  },
-  "pugna_life_drain": {
-   "excess": 1.1
+   "excess": 11.75
   },
   "queenofpain_shadow_strike": {
-   "excess": 2.64
+   "excess": 0.15
   },
   "rattletrap_hookshot": {
-   "excess": -3.34
+   "excess": -0.94
   },
   "razor_eye_of_the_storm": {
-   "excess": 6.66
+   "excess": 6.18
   },
   "riki_tricks_of_the_trade": {
-   "excess": 3.27
+   "excess": 2.09
   },
   "ringmaster_the_box": {
-   "excess": 4.15
+   "excess": 3.39
+  },
+  "sandking_burrowstrike": {
+   "excess": 2.03
   },
   "sandking_epicenter": {
-   "excess": -2.23
+   "excess": 0.06
   },
   "shadow_demon_demonic_purge": {
-   "excess": 1.26
-  },
-  "shadow_shaman_shackles": {
    "excess": 0.01
   },
+  "shadow_shaman_shackles": {
+   "excess": 0.14
+  },
   "shredder_reactive_armor": {
-   "excess": 7.95
+   "excess": 6.92
   },
   "silencer_global_silence": {
-   "excess": -0.25
+   "excess": 0.83
   },
   "skeleton_king": {
-   "excess": 7.75
+   "excess": 8.1
   },
   "skywrath_mage_ancient_seal": {
-   "excess": 2.66
+   "excess": 2.03
   },
   "skywrath_mage_concussive_shot": {
-   "excess": 1.25
+   "excess": 1.62
   },
   "skywrath_mage_mystic_flare": {
-   "excess": 1.16
+   "excess": 1.53
   },
   "slardar": {
-   "excess": 6.61,
+   "excess": 4.62,
    "needs": [
     "slardar_slithereen_crush"
    ]
   },
   "slark_pounce": {
-   "excess": 7.6
+   "excess": 6.05
   },
   "snapfire_mortimer_kisses": {
-   "excess": -2.91
+   "excess": -3.52
   },
   "sniper_assassinate": {
-   "excess": 8.22
+   "excess": 4.38
   },
   "spectre_haunt": {
-   "excess": 2.74
+   "excess": 3.75
   },
   "spirit_breaker_greater_bash": {
-   "excess": 3.81
+   "excess": 1.41
   },
   "spirit_breaker_nether_strike": {
-   "excess": 2.04
+   "excess": -2.02
   },
   "storm_spirit_electric_vortex": {
-   "excess": 7.45
+   "excess": 4.75
   },
   "sven_storm_bolt": {
-   "excess": 3.28
+   "excess": 4.34
   },
   "templar_assassin_psionic_trap": {
-   "excess": -3.54
+   "excess": -2.04
   },
   "terrorblade_metamorphosis": {
-   "excess": 3.71
+   "excess": 4.81
   },
   "tidehunter_gush": {
-   "excess": 8.26
+   "excess": 7.01
   },
   "tinker_deploy_turrets": {
-   "excess": 3.95
+   "excess": 2.43
   },
   "tinker_laser": {
-   "excess": 4.98
+   "excess": 3.72
   },
   "tinker_march_of_the_machines": {
-   "excess": 4.33
+   "excess": 2.16
   },
   "tiny_tree_grab": {
-   "excess": -1.51
+   "excess": -3.61
   },
   "treant_overgrowth": {
-   "excess": 7.48
+   "excess": 8.54
   },
   "tusk_walrus_punch": {
-   "excess": -1.02
+   "excess": -1.18
   },
   "undying_decay": {
-   "excess": 5.17
+   "excess": 2.91
   },
   "ursa_enrage": {
-   "excess": 3.04
+   "excess": 2.07
   },
   "vengefulspirit_command_aura": {
-   "excess": 14.98
+   "excess": 11.31
   },
   "venomancer_noxious_plague": {
-   "excess": 0.89
+   "excess": 1.34
   },
   "viper_corrosive_skin": {
-   "excess": 2.65,
+   "excess": 2.96,
    "needs": [
     "viper_viper_strike",
     "viper_nethertoxin"
    ]
   },
   "viper_viper_strike": {
-   "excess": -1.96,
+   "excess": -2.81,
    "needs": [
     "viper_corrosive_skin",
     "viper_nethertoxin"
    ]
   },
   "visage": {
-   "excess": 5.46
+   "excess": 4.82
   },
   "void_spirit_resonant_pulse": {
-   "excess": 9.41
+   "excess": 6.78
   },
   "warlock_rain_of_chaos": {
-   "excess": 4.31
+   "excess": 3.59
   },
   "weaver_time_lapse": {
-   "excess": -1.8
+   "excess": 0.68
   },
   "windrunner": {
-   "excess": 5.36
+   "excess": 5.15
   },
   "winter_wyvern_arctic_burn": {
-   "excess": 11.04
+   "excess": 9.27
   },
   "wisp_spirits": {
-   "excess": 16.39
+   "excess": 5.25
   },
   "witch_doctor_death_ward": {
-   "excess": 4.12
+   "excess": 3.46
   },
   "zuus_thundergods_wrath": {
-   "excess": 2.53
+   "excess": 1.15
   }
  },
  "shard": {
   "abaddon_aphotic_shield": {
-   "excess": -0.18
+   "excess": 0.56
   },
   "abyssal_underlord_firestorm": {
-   "excess": 0.04
+   "excess": 0.23
   },
   "alchemist_chemical_rage": {
-   "excess": 5.51
+   "excess": 4.23
   },
   "ancient_apparition_ice_blast": {
-   "excess": -3.72
+   "excess": -0.95
   },
   "antimage_counterspell": {
-   "excess": 2.02
+   "excess": 1.4
   },
   "axe_battle_hunger": {
-   "excess": 1.71,
+   "excess": 2.79,
    "needs": [
     "axe_berserkers_call"
    ]
   },
   "axe_berserkers_call": {
-   "excess": -0.76,
+   "excess": -1.71,
    "needs": [
     "axe_battle_hunger"
    ]
   },
   "bane_brain_sap": {
-   "excess": 4.94
+   "excess": 2.72
   },
   "batrider_sticky_napalm": {
-   "excess": 7.29
+   "excess": 8.1
   },
   "beastmaster_wild_axes": {
-   "excess": -1.14
+   "excess": -1.45
   },
   "bloodseeker_bloodrage": {
-   "excess": 7.43
+   "excess": 6.76
   },
   "bounty_hunter_wind_walk": {
-   "excess": 0.99
+   "excess": 1.67
   },
   "brewmaster": {
-   "excess": 2.34
+   "excess": 3.09
   },
   "bristleback_quill_spray": {
-   "excess": -0.75
+   "excess": -1.36
   },
   "broodmother_insatiable_hunger": {
-   "excess": 9.25
+   "excess": 7.1
   },
   "centaur_double_edge": {
-   "excess": 10.9
+   "excess": 7.5
   },
   "chaos_knight_chaos_bolt": {
-   "excess": -1.29
+   "excess": -0.52
   },
   "chen_holy_persuasion": {
-   "excess": 4.28
+   "excess": -2.77
   },
   "clinkz_wind_walk": {
-   "excess": -4.66
+   "excess": -3.91
   },
   "crystal_maiden_frostbite": {
-   "excess": -3.12
+   "excess": -4.44
   },
   "dark_seer_surge": {
-   "excess": 5.31
+   "excess": 4.86
   },
   "dark_willow_cursed_crown": {
-   "excess": 2.02
+   "excess": 1.35
   },
   "dawnbreaker_fire_wreath": {
-   "excess": 5.03
+   "excess": 2.02
   },
-  "dazzle": {
-   "excess": 1.3
+  "dazzle_nothl_projection": {
+   "excess": -0.07
   },
-  "death_prophet_spirit_siphon": {
-   "excess": 1.97
+  "death_prophet_carrion_swarm": {
+   "excess": -0.23
   },
   "disruptor_kinetic_field": {
-   "excess": -1.88
+   "excess": -0.47
   },
   "doom_bringer_devour": {
-   "excess": 0.77
+   "excess": 0.71
   },
   "dragon_knight_elder_dragon_form": {
-   "excess": -1.59
+   "excess": -2.08
   },
   "drow_ranger_marksmanship": {
-   "excess": 6.27
+   "excess": 5.11
   },
   "earth_spirit_geomagnetic_grip": {
-   "excess": 4.6
+   "excess": 2.3
   },
   "earthshaker_fissure": {
-   "excess": -1.11
+   "excess": 1.11
   },
   "elder_titan_echo_stomp": {
-   "excess": -0.51,
+   "excess": -1.67,
    "needs": [
     "elder_titan_ancestral_spirit"
    ]
   },
   "ember_spirit": {
-   "excess": 7.29
+   "excess": 4.83
   },
   "ember_spirit_fire_remnant": {
-   "excess": 6.14
+   "excess": 4.61
   },
   "enchantress_untouchable": {
-   "excess": -1.08
+   "excess": 1.95
   },
   "enigma_malefice": {
-   "excess": 1.63
+   "excess": 1.0
   },
   "faceless_void_time_dilation": {
-   "excess": 4.8
+   "excess": 4.73
   },
   "furion_wrath_of_nature": {
-   "excess": -1.87
+   "excess": -2.89
   },
   "grimstroke_spirit_walk": {
-   "excess": 3.81
+   "excess": 2.76
   },
   "gyrocopter_homing_missile": {
-   "excess": -2.59
+   "excess": -1.68
   },
   "hoodwink_sharpshooter": {
-   "excess": 0.17
+   "excess": -1.78
   },
   "huskar_berserkers_blood": {
-   "excess": 1.59
+   "excess": 2.18
   },
   "juggernaut_healing_ward": {
-   "excess": 4.91
+   "excess": 3.71
   },
   "keeper_of_the_light_spirit_form": {
-   "excess": 0.29
+   "excess": 0.1
   },
   "kunkka_ghostship": {
-   "excess": -1.84
+   "excess": -1.93
   },
   "largo": {
-   "excess": 2.15
+   "excess": 2.26
   },
   "legion_commander_overwhelming_odds": {
-   "excess": 2.39
+   "excess": 0.58
   },
   "leshrac_split_earth": {
-   "excess": 5.4
+   "excess": 0.72
   },
   "lich_chain_frost": {
-   "excess": -2.27
+   "excess": -1.05
   },
   "life_stealer_infest": {
-   "excess": 0.12
+   "excess": 0.09
   },
   "lina_laguna_blade": {
-   "excess": -0.38
+   "excess": -0.62
   },
   "lion_mana_drain": {
-   "excess": 2.91
+   "excess": 2.26
   },
   "lone_druid_savage_roar": {
-   "excess": 4.45
+   "excess": 3.3
   },
   "luna_lunar_orbit": {
-   "excess": 6.69
+   "excess": 3.97
   },
   "lycan_summon_wolves": {
-   "excess": 3.05
+   "excess": 0.9
   },
   "magnataur_skewer": {
-   "excess": -0.74
+   "excess": -0.04
   },
   "marci_companion_run": {
-   "excess": 4.64
+   "excess": 3.18
   },
   "mars_spear": {
-   "excess": 5.2
+   "excess": 3.73
   },
   "medusa_mystic_snake": {
-   "excess": -0.55
+   "excess": -0.91
   },
   "mirana": {
-   "excess": 2.54
+   "excess": 2.15
   },
   "mirana_leap": {
-   "excess": 6.27
+   "excess": 5.55
   },
   "monkey_king_boundless_strike": {
-   "excess": 0.47
+   "excess": 1.38
   },
   "muerta_pierce_the_veil": {
-   "excess": 0.45
+   "excess": 0.06
   },
   "naga_siren_song_of_the_siren": {
-   "excess": 4.18
+   "excess": 3.9
   },
   "necrolyte_death_pulse": {
-   "excess": -1.73
+   "excess": -1.08
   },
   "nevermore_shadowraze2": {
-   "excess": -0.49
+   "excess": 0.65
   },
   "night_stalker_void": {
-   "excess": 2.06
+   "excess": -0.72
   },
   "nyx_assassin_vendetta": {
-   "excess": 2.71
+   "excess": 2.24
   },
   "obsidian_destroyer_astral_imprisonment": {
-   "excess": 4.95
+   "excess": 3.37
   },
   "ogre_magi_ignite": {
-   "excess": -0.36
+   "excess": -0.63
   },
   "omniknight_purification": {
-   "excess": 5.33
+   "excess": 3.8
   },
   "oracle_false_promise": {
-   "excess": 4.64
+   "excess": 4.83
   },
   "pangolier_gyroshell": {
-   "excess": 0.43
+   "excess": 1.31
   },
   "phantom_assassin": {
-   "excess": 7.35
+   "excess": 6.72
   },
   "phantom_lancer_juxtapose": {
-   "excess": 2.99
+   "excess": 2.12
   },
   "phoenix_sun_ray": {
-   "excess": 4.14,
+   "excess": -4.3,
    "needs": [
     "phoenix_supernova"
    ]
   },
   "primal_beast_pulverize": {
-   "excess": 1.03
+   "excess": 1.6
   },
   "puck_phase_shift": {
-   "excess": 6.33
+   "excess": 5.39
   },
   "pudge_meat_hook": {
-   "excess": -0.72
+   "excess": 0.17
   },
   "pugna_life_drain": {
-   "excess": -2.28
+   "excess": -1.54
   },
   "pugna_nether_ward": {
-   "excess": -0.65
+   "excess": -1.05
   },
   "queenofpain_blink": {
-   "excess": 2.85
+   "excess": 1.81
   },
   "rattletrap_hookshot": {
-   "excess": 1.28
+   "excess": 0.27
   },
   "razor_storm_surge": {
-   "excess": 1.63
+   "excess": 2.01
   },
   "riki_smoke_screen": {
-   "excess": 2.29
+   "excess": 4.13
   },
   "ringmaster_wheel": {
-   "excess": -2.38
+   "excess": -2.22
   },
   "rubick_telekinesis": {
-   "excess": 2.22
+   "excess": 2.57
   },
   "sandking_epicenter": {
-   "excess": 6.48
+   "excess": 3.18
   },
   "shadow_demon_demonic_purge": {
-   "excess": 2.33
+   "excess": 4.13
   },
   "shadow_shaman_mass_serpent_ward": {
-   "excess": 1.95
+   "excess": 1.01
   },
   "shredder_chakram": {
-   "excess": 4.27
+   "excess": 2.28
   },
   "silencer_glaives_of_wisdom": {
-   "excess": 11.59
+   "excess": 10.92
   },
   "skeleton_king_mortal_strike": {
-   "excess": 7.69
+   "excess": 7.98
   },
   "skywrath_mage_arcane_bolt": {
-   "excess": 1.79
+   "excess": 1.43
   },
   "slardar_slithereen_crush": {
-   "excess": 0.72
+   "excess": 1.58
   },
   "slark_shadow_dance": {
-   "excess": 3.78
+   "excess": 3.81
   },
   "snapfire_firesnap_cookie": {
-   "excess": 1.63
+   "excess": 0.75
   },
   "sniper_assassinate": {
-   "excess": -0.15
+   "excess": -1.94
   },
   "spectre_dispersion": {
-   "excess": -0.02
+   "excess": -0.01
   },
   "spirit_breaker_nether_strike": {
-   "excess": 1.05
+   "excess": -1.18
   },
   "storm_spirit_overload": {
-   "excess": 2.87
+   "excess": 2.5
   },
   "sven_warcry": {
-   "excess": 6.63
+   "excess": 5.46
   },
   "techies": {
-   "excess": 0.37
+   "excess": -0.43
   },
   "templar_assassin_refraction": {
-   "excess": 2.35
+   "excess": 2.31
   },
   "terrorblade_sunder": {
-   "excess": 2.71
+   "excess": 1.59
   },
   "tidehunter_ravage": {
-   "excess": 0.32
+   "excess": 1.98
   },
   "tinker_rearm": {
-   "excess": -1.37
+   "excess": -1.39
   },
   "tiny_grow": {
-   "excess": 1.07
+   "excess": 1.82
   },
   "treant_overgrowth": {
-   "excess": 0.54
+   "excess": 0.71
   },
   "troll_warlord_fervor": {
-   "excess": 9.36
+   "excess": 6.95
   },
   "tusk_tag_team": {
-   "excess": 2.85
+   "excess": 3.12
   },
   "undying_tombstone": {
-   "excess": -2.16
+   "excess": -2.22
   },
   "ursa_earthshock": {
-   "excess": 1.84
+   "excess": 1.57
   },
   "vengefulspirit_magic_missile": {
-   "excess": 0.29
+   "excess": 1.01
   },
   "venomancer_venomous_gale": {
-   "excess": -3.01
+   "excess": -3.13
   },
   "viper_poison_attack": {
-   "excess": 14.59
+   "excess": 12.55
   },
   "visage_gravekeepers_cloak": {
-   "excess": 3.92
+   "excess": 4.66
   },
   "void_spirit_aether_remnant": {
-   "excess": 0.79
+   "excess": 2.54
   },
   "warlock": {
-   "excess": -2.45
+   "excess": -2.8
   },
   "warlock_upheaval": {
-   "excess": 0.19
+   "excess": -2.34
   },
   "weaver_shukuchi": {
-   "excess": -3.04
+   "excess": -3.25
   },
   "winter_wyvern_cold_embrace": {
-   "excess": 1.7
+   "excess": 0.39
   },
   "wisp_tether": {
-   "excess": 1.19
+   "excess": 1.69
   },
   "witch_doctor_death_ward": {
-   "excess": 2.73
+   "excess": 1.31
   },
   "zuus_arc_lightning": {
-   "excess": 0.49
+   "excess": -2.65
   }
- }
+ },
+ "patch": "7.42"
 }

@@ -1,0 +1,161 @@
+{
+ "description": "Hand-set role skew, kept across data rebuilds by scripts/build-role-skew.py. list_values: per-role list value set by hand before z-scoring (pos1 = GPM shift, mid = stat formula score, support = K+A shift minus kills shift); offlane_adjust: points added to the strength-hero pick share %. final_z: per-role z-scores that replace the computed ones.",
+ "list_values": {
+  "pos1": {
+   "drow_ranger_frost_arrows": 0.2,
+   "zuus_arc_lightning": 0.15,
+   "kunkka_tidebringer": 0.06,
+   "beastmaster_wild_axes": 0.06,
+   "ember_spirit_fire_remnant": 0.06,
+   "slardar_amplify_damage": 0.05,
+   "windrunner_focusfire": 0.05,
+   "dark_seer_wall_of_replica": 0.05,
+   "monkey_king_jingu_mastery": 0.05,
+   "bane_fiends_grip": 0.03,
+   "abyssal_underlord_dark_portal": 0.0,
+   "razor_storm_surge": 0.0,
+   "axe_counter_helix": 0.0,
+   "lion_impale": 0.0,
+   "lion_voodoo": 0.0,
+   "shadow_shaman_voodoo": 0.0,
+   "razor_eye_of_the_storm": 0.0,
+   "death_prophet_carrion_swarm": 0.0,
+   "sven_storm_bolt": 0.0,
+   "riki_backstab": 0.0,
+   "phantom_assassin_stifling_dagger": 0.0,
+   "furion_force_of_nature": 0.0,
+   "enchantress_impetus": 0.0,
+   "bounty_hunter_wind_walk": 0.0,
+   "bounty_hunter_track": 0.0,
+   "batrider_firefly": 0.0,
+   "alchemist_unstable_concoction": 0.0,
+   "obsidian_destroyer_arcane_orb": 0.0,
+   "nyx_assassin_vendetta": 0.0,
+   "magnataur_reverse_polarity": 0.0,
+   "tusk_walrus_punch": 0.0,
+   "techies_land_mines": 0.0,
+   "abyssal_underlord_firestorm": 0.0,
+   "drow_ranger_wave_of_silence": 0.0,
+   "winter_wyvern_winters_curse": 0.0,
+   "pangolier_shield_crash": 0.0,
+   "dawnbreaker_solar_guardian": 0.0,
+   "bounty_hunter_shuriken_toss": -0.2,
+   "earthshaker_aftershock": -0.2,
+   "ember_spirit_searing_chains": -0.2,
+   "ember_spirit_flame_guard": -0.2,
+   "rubick_arcane_supremacy": -0.2,
+   "invoker_forge_spirit_ad": -0.2
+  },
+  "mid": {
+   "ember_spirit_fire_remnant": 3.71,
+   "razor_plasma_field": 3.71,
+   "hoodwink_acorn_shot": 3.71,
+   "morphling_waveform": 3.26,
+   "death_prophet_spirit_siphon": 2.93,
+   "ember_spirit_flame_guard": 2.93,
+   "queenofpain_scream_of_pain": 2.74,
+   "monkey_king_boundless_strike": 2.57,
+   "sniper_take_aim": 2.57,
+   "tiny_toss": 2.47,
+   "marci_companion_run": 2.47,
+   "pudge_rot": 2.42,
+   "tusk_snowball": 2.42,
+   "largo_catchy_lick": 2.0,
+   "shredder_timber_chain": 2.0,
+   "spectre_dispersion": 1.73,
+   "void_spirit_dissimilate": 1.73,
+   "void_spirit_aether_remnant": 1.73,
+   "viper_poison_attack": 1.73,
+   "life_stealer_feast": 1.04,
+   "ursa_fury_swipes": 1.04
+  },
+  "support": {
+   "slark_shadow_dance": 0.05,
+   "lich_frost_nova": 0.05,
+   "rattletrap_battery_assault": 0.05,
+   "witch_doctor_maledict": 0.05,
+   "ogre_magi_bloodlust": 0.04,
+   "jakiro_liquid_fire": 0.03,
+   "visage_soul_assumption": 0.03,
+   "abaddon_borrowed_time": 0.019,
+   "lycan_howl": 0.0,
+   "zuus_thundergods_wrath": 0.0,
+   "viper_nethertoxin": 0.0,
+   "luna_lucent_beam": 0.0,
+   "enchantress_impetus": -0.02,
+   "spectre_haunt": -0.06
+  }
+ },
+ "offlane_adjust": {
+  "abaddon_borrowed_time": 20.0,
+  "dark_seer_ion_shell": 20.0,
+  "bloodseeker_thirst": 20.0,
+  "batrider_firefly": 20.0,
+  "brewmaster_primal_split": 20.0,
+  "sandking_sand_storm": 20.0,
+  "beastmaster_primal_roar": 20.0,
+  "enigma_black_hole": 20.0,
+  "brewmaster_drunken_brawler": 20.0,
+  "earth_spirit_geomagnetic_grip": -20.0,
+  "lycan_summon_wolves": 20.0,
+  "enigma_demonic_conversion": 20.0,
+  "visage_summon_familiars": 20.0,
+  "pangolier_swashbuckle": 20.0,
+  "beastmaster_wild_axes": 20.0,
+  "beastmaster_summon_razorback": 20.0,
+  "lone_druid_spirit_link": 20.0,
+  "sven_great_cleave": -20.0,
+  "undying_tombstone": -20.0,
+  "largo_catchy_lick": -20.0,
+  "undying_soul_rip": -20.0,
+  "tiny_tree_grab": -20.0,
+  "treant_living_armor": -20.0,
+  "tusk_tag_team": -20.0,
+  "pudge_meat_hook": -20.0
+ },
+ "final_z": {
+  "tinker_rearm": {
+   "pos1": 0
+  },
+  "viper_corrosive_skin": {
+   "pos1": 0.5
+  },
+  "void_spirit_aether_remnant": {
+   "pos1": -0.2,
+   "offlane": -0.2
+  },
+  "vengefulspirit_command_aura": {
+   "support": -0.2
+  },
+  "windrunner_windrun": {
+   "pos1": 0.5,
+   "mid": 0.6,
+   "offlane": 0.5,
+   "support": 0.5
+  },
+  "gyrocopter_rocket_barrage": {
+   "support": 0.3
+  },
+  "terrorblade_sunder": {
+   "pos1": 0.2,
+   "support": -0.1
+  },
+  "slark_shadow_dance": {
+   "support": 0.8
+  },
+  "leshrac_pulse_nova": {
+   "pos1": 0.5,
+   "offlane": 0.5
+  },
+  "weaver_shukuchi": {
+   "offlane": 0.7,
+   "support": 0.7
+  },
+  "abaddon_borrowed_time": {
+   "offlane": 1.8,
+   "pos1": 1.2,
+   "support": 0.3,
+   "mid": 0
+  }
+ }
+}
