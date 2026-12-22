@@ -396,5 +396,16 @@
   "judge_acc": 0.6429,
   "newest_held_out_acc": 0.6472,
   "verdicts_fit": "21/21"
+ },
+ {
+  "date": "2026-12-22",
+  "trained_on": 94382,
+  "new_games": 9990,
+  "forward_acc": 0.6484,
+  "forward_logloss": 0.6326,
+  "draft_only_acc": 0.6552,
+  "judge_acc": 0.6435,
+  "newest_held_out_acc": 0.6511,
+  "verdicts_fit": "21/21"
  }
 ]
